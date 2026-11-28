@@ -1,5 +1,5 @@
 ('C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
- 'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\PYZ-00.pyz',
+ 'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\PYZ-00.pyz',
  [('Classes', '-', 'PYMODULE'),
   ('Classes.Blackjack', '-', 'PYMODULE'),
   ('Classes.Blackjack.blackjack',

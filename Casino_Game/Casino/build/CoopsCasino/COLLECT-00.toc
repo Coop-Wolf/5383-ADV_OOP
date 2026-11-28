@@ -1,8 +1,4 @@
-([('CasinoApp.exe',
-   'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\CasinoApp.exe',
-   'EXECUTABLE'),
-  ('Classes\\Blackjack\\__pycache__\\blackjack.cpython-311.pyc',
+([('Classes\\Blackjack\\__pycache__\\blackjack.cpython-311.pyc',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
    'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Blackjack\\__pycache__\\blackjack.cpython-311.pyc',
    'DATA'),
@@ -274,6 +270,10 @@
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
    'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\util.py',
    'DATA'),
+  ('CoopsCasino.exe',
+   'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\CoopsCasino.exe',
+   'EXECUTABLE'),
   ('SDL2.dll',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
    'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\.venv\\Lib\\site-packages\\pygame\\SDL2.dll',
@@ -760,7 +760,7 @@
    'BINARY'),
   ('base_library.zip',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\base_library.zip',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\base_library.zip',
    'DATA'),
   ('freetype.dll',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '

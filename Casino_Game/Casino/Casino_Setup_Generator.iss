@@ -16,7 +16,7 @@ DisableProgramGroupPage=yes
 ; Prevents UAC admin elevation prompts
 PrivilegesRequired=lowest
 OutputDir=Output
-OutputBaseFilename=CasinoApp_Setup
+OutputBaseFilename=CoopsCasino_Setup
 Compression=lzma
 SolidCompression=yes
 WizardStyle=modern
@@ -28,8 +28,8 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-; Pulls everything compiled by PyInstaller in dist\CasinoApp
-Source: "dist\CasinoApp\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+; Pulls everything compiled by PyInstaller in dist\CoopsCasino
+Source: "dist\CoopsCasino\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"

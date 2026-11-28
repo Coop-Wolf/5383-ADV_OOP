@@ -88,8 +88,8 @@ Connect multiple players on the same Wi-Fi or mobile hotspot via **TCP port `555
 ## 🚀 Installation & How to Run
 
 ### 🪟 Windows (Recommended)
-1. Download **[CasinoApp_Setup.exe](Casino/Output/CasinoApp_Setup.exe)** from the repository.
-2. Run the installer and launch **Coop's Casino** (`CasinoApp.exe`) from your Desktop or Start Menu.
+1. Download **[CoopsCasino_Setup.exe](Casino/Output/CoopsCasino_Setup.exe)** from the repository.
+2. Run the installer and launch **Coop's Casino** (`CoopsCasino.exe`) from your Desktop or Start Menu.
 
 ### 🍎 Mac (via Wine)
 1. Install Homebrew (follow the on-screen prompts and enter your Mac password when asked):
@@ -116,7 +116,7 @@ Connect multiple players on the same Wi-Fi or mobile hotspot via **TCP port `555
 6. Navigate to Downloads and run the installer:
    ```bash
    cd ~/Downloads
-   wine CasinoApp_Setup.exe
+   wine CoopsCasino_Setup.exe
    ```
 
 ### 🐧 Linux (via Wine)
@@ -127,7 +127,7 @@ Connect multiple players on the same Wi-Fi or mobile hotspot via **TCP port `555
 2. Navigate to the extracted application folder and run:
    ```bash
    cd /path/to/folder
-   wine CasinoApp.exe
+   wine CoopsCasino.exe
    ```
 
 ### 💻 Run from Source

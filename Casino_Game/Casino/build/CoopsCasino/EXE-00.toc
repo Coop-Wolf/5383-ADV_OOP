@@ -1,5 +1,5 @@
 ('C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
- 'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\CasinoApp.exe',
+ 'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\CoopsCasino.exe',
  True,
  False,
  True,
@@ -32,31 +32,31 @@
  None,
  None,
  'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
- 'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\CasinoApp.pkg',
+ 'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\CoopsCasino.pkg',
  [('pyi-contents-directory _internal', '', 'OPTION'),
   ('PYZ-00.pyz',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\PYZ-00.pyz',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\PYZ-00.pyz',
    'PYZ'),
   ('struct',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\localpycs\\struct.pyc',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\localpycs\\struct.pyc',
    'PYMODULE'),
   ('pyimod01_archive',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\localpycs\\pyimod01_archive.pyc',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\localpycs\\pyimod01_archive.pyc',
    'PYMODULE'),
   ('pyimod02_importers',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\localpycs\\pyimod02_importers.pyc',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\localpycs\\pyimod02_importers.pyc',
    'PYMODULE'),
   ('pyimod03_ctypes',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\localpycs\\pyimod03_ctypes.pyc',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\localpycs\\pyimod03_ctypes.pyc',
    'PYMODULE'),
   ('pyimod04_pywin32',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\localpycs\\pyimod04_pywin32.pyc',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CoopsCasino\\localpycs\\pyimod04_pywin32.pyc',
    'PYMODULE'),
   ('pyiboot01_bootstrap',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
@@ -85,7 +85,7 @@
  [],
  False,
  False,
- 1795900479,
+ 1795903319,
  [('run.exe',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
    'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\run.exe',
