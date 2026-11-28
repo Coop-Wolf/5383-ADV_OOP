@@ -88,7 +88,7 @@ Connect multiple players on the same Wi-Fi or mobile hotspot via **TCP port `555
 ## 🚀 Installation & How to Run
 
 ### 🪟 Windows (Recommended)
-1. Download **[CoopsCasino_Setup.exe](Casino/Output/CoopsCasino_Setup.exe)** from the repository.
+1. Download **[CoopsCasino_Setup.zip](Casino/Output/CoopsCasino_Setup.zip)** from the repository.
 2. Run the installer and launch **Coop's Casino** (`CoopsCasino.exe`) from your Desktop or Start Menu.
 
 ### 🍎 Mac (via Wine)
