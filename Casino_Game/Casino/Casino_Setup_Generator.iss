@@ -1,8 +1,8 @@
 ; Script generated for Casino App
-#define MyAppName "Casino App"
+#define MyAppName "Coop's Casino"
 #define MyAppVersion "1.0"
 #define MyAppPublisher "Cooper"
-#define MyAppExeName "CasinoApp.exe"
+#define MyAppExeName "CoopsCasino.exe"
 
 [Setup]
 AppId={{E5D93B3C-8A9F-4D2B-8E42-B962A5210D31}

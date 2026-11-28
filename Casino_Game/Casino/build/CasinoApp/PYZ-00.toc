@@ -1,188 +1,188 @@
 ('C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
- 'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\build\\CasinoApp\\PYZ-00.pyz',
+ 'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\build\\CasinoApp\\PYZ-00.pyz',
  [('Classes', '-', 'PYMODULE'),
   ('Classes.Blackjack', '-', 'PYMODULE'),
   ('Classes.Blackjack.blackjack',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\Blackjack\\blackjack.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Blackjack\\blackjack.py',
    'PYMODULE'),
   ('Classes.Blackjack.blackjackdealer',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\Blackjack\\blackjackdealer.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Blackjack\\blackjackdealer.py',
    'PYMODULE'),
   ('Classes.Blackjack.blackjackhand',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\Blackjack\\blackjackhand.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Blackjack\\blackjackhand.py',
    'PYMODULE'),
   ('Classes.Blackjack.blackjackplayer',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\Blackjack\\blackjackplayer.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Blackjack\\blackjackplayer.py',
    'PYMODULE'),
   ('Classes.Slots', '-', 'PYMODULE'),
   ('Classes.Slots.cowsgonewild',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\Slots\\cowsgonewild.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Slots\\cowsgonewild.py',
    'PYMODULE'),
   ('Classes.Slots.fruits',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\Slots\\fruits.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Slots\\fruits.py',
    'PYMODULE'),
   ('Classes.Slots.goldrush',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\Slots\\goldrush.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Slots\\goldrush.py',
    'PYMODULE'),
   ('Classes.Slots.slot',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\Slots\\slot.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Slots\\slot.py',
    'PYMODULE'),
   ('Classes.Slots.wildwest',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\Slots\\wildwest.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\Slots\\wildwest.py',
    'PYMODULE'),
   ('Classes.VideoPoker', '-', 'PYMODULE'),
   ('Classes.VideoPoker.videopoker',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\VideoPoker\\videopoker.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\VideoPoker\\videopoker.py',
    'PYMODULE'),
   ('Classes.VideoPoker.videopokerhand',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\VideoPoker\\videopokerhand.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\VideoPoker\\videopokerhand.py',
    'PYMODULE'),
   ('Classes.VideoPoker.videopokerplayer',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\VideoPoker\\videopokerplayer.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\VideoPoker\\videopokerplayer.py',
    'PYMODULE'),
   ('Classes.War', '-', 'PYMODULE'),
   ('Classes.War.war',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\War\\war.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\War\\war.py',
    'PYMODULE'),
   ('Classes.War.warplayer',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\War\\warplayer.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\War\\warplayer.py',
    'PYMODULE'),
   ('Classes.card',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\card.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\card.py',
    'PYMODULE'),
   ('Classes.dealer',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\dealer.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\dealer.py',
    'PYMODULE'),
   ('Classes.deck',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\deck.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\deck.py',
    'PYMODULE'),
   ('Classes.game',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\game.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\game.py',
    'PYMODULE'),
   ('Classes.hand',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\hand.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\hand.py',
    'PYMODULE'),
   ('Classes.player',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\player.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\player.py',
    'PYMODULE'),
   ('Classes.util',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Classes\\util.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Classes\\util.py',
    'PYMODULE'),
   ('Database', '-', 'PYMODULE'),
   ('Database.createDB',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Database\\createDB.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Database\\createDB.py',
    'PYMODULE'),
   ('Database.database',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\Database\\database.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\Database\\database.py',
    'PYMODULE'),
   ('UI', '-', 'PYMODULE'),
   ('UI.cards',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\cards.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\cards.py',
    'PYMODULE'),
   ('UI.chat_overlay',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\chat_overlay.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\chat_overlay.py',
    'PYMODULE'),
   ('UI.chips',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\chips.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\chips.py',
    'PYMODULE'),
   ('UI.constants',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\constants.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\constants.py',
    'PYMODULE'),
   ('UI.screens', '-', 'PYMODULE'),
   ('UI.screens.add_fundsUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\add_fundsUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\add_fundsUI.py',
    'PYMODULE'),
   ('UI.screens.blackjackUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\blackjackUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\blackjackUI.py',
    'PYMODULE'),
   ('UI.screens.cowsgonewildUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\cowsgonewildUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\cowsgonewildUI.py',
    'PYMODULE'),
   ('UI.screens.fruitsUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\fruitsUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\fruitsUI.py',
    'PYMODULE'),
   ('UI.screens.goldrushUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\goldrushUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\goldrushUI.py',
    'PYMODULE'),
   ('UI.screens.loginUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\loginUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\loginUI.py',
    'PYMODULE'),
   ('UI.screens.menuUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\menuUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\menuUI.py',
    'PYMODULE'),
   ('UI.screens.screenUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\screenUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\screenUI.py',
    'PYMODULE'),
   ('UI.screens.settingsUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\settingsUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\settingsUI.py',
    'PYMODULE'),
   ('UI.screens.slotsmenuUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\slotsmenuUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\slotsmenuUI.py',
    'PYMODULE'),
   ('UI.screens.statsUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\statsUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\statsUI.py',
    'PYMODULE'),
   ('UI.screens.videoPokerUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\videoPokerUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\videoPokerUI.py',
    'PYMODULE'),
   ('UI.screens.warUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\warUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\warUI.py',
    'PYMODULE'),
   ('UI.screens.wildwestUI',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\screens\\wildwestUI.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\screens\\wildwestUI.py',
    'PYMODULE'),
   ('UI.slots_helper',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\slots_helper.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\slots_helper.py',
    'PYMODULE'),
   ('UI.symbols',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\symbols.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\symbols.py',
    'PYMODULE'),
   ('UI.widgets',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\UI\\widgets.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\UI\\widgets.py',
    'PYMODULE'),
   ('__future__',
    'C:\\Program '
@@ -378,7 +378,7 @@
    'PYMODULE'),
   ('client',
    'C:\\Users\\coope\\OneDrive\\Documents\\MSU-Computer Science '
-   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\UI_Branch\\Casino\\client.py',
+   'Clases\\CMPS-5383-ADV_OOP\\5383-ADV_OOP\\Casino_Game\\Casino\\client.py',
    'PYMODULE'),
   ('cmd',
    'C:\\Program '

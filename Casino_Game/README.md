@@ -105,7 +105,7 @@ Connect multiple players on the same Wi-Fi or mobile hotspot via **TCP port `555
 ### 💻 Run from Source
 **Requires:** Python 3.11+ and `pygame`
 ```bash
-git clone [https://github.com/Coop-Wolf/5383-ADV_OOP.git](https://github.com/Coop-Wolf/5383-ADV_OOP.git)
+git clone https://github.com/Coop-Wolf/5383-ADV_OOP.git
 cd 5383-ADV_OOP/Casino_Game/Casino
 pip install pygame
 python main.py
