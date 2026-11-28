@@ -91,6 +91,34 @@ Connect multiple players on the same Wi-Fi or mobile hotspot via **TCP port `555
 1. Download **[CasinoApp_Setup.exe](Casino/Output/CasinoApp_Setup.exe)** from the repository.
 2. Run the installer and launch **Coop's Casino** (`CasinoApp.exe`) from your Desktop or Start Menu.
 
+### 🍎 Mac (via Wine)
+1. Install Homebrew (follow the on-screen prompts and enter your Mac password when asked):
+   ```bash
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   ```
+2. Add Homebrew to your PATH (required on Apple Silicon M1–M4 Macs):
+   ```bash
+   echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
+   eval "$(/opt/homebrew/bin/brew shellenv)"
+   ```
+3. Install Rosetta 2 (needed on Apple Silicon Macs to run x86 Windows apps):
+   ```bash
+   softwareupdate --install-rosetta --agree-to-license
+   ```
+4. Install Wine:
+   ```bash
+   brew install --cask wine-stable
+   ```
+5. Clear the macOS Gatekeeper quarantine block on Wine:
+   ```bash
+   xattr -dr com.apple.quarantine "/Applications/Wine Stable.app"
+   ```
+6. Navigate to Downloads and run the installer:
+   ```bash
+   cd ~/Downloads
+   wine CasinoApp_Setup.exe
+   ```
+
 ### 🐧 Linux (via Wine)
 1. Install Wine and Winetricks:
    ```bash
@@ -109,3 +137,4 @@ git clone https://github.com/Coop-Wolf/5383-ADV_OOP.git
 cd 5383-ADV_OOP/Casino_Game/Casino
 pip install pygame
 python main.py
+```
