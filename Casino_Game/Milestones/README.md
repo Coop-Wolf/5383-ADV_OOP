@@ -1,10 +1,10 @@
-# Casino Project Milestones (Pygame + SQLite Desktop App)
+# Casino Project Milestones
 
 **Tech stack:** Python, Pygame (GUI), SQLite (database)
 
 ---
 
-# Milestone 1 — Finish the Casino Engine [CHECK]
+# [x] Milestone 1 — Finish the Casino Engine
 *Week 0*
 
 **Goal:** Make the current terminal casino stable and complete.
@@ -28,7 +28,7 @@
 
 ---
 
-# Milestone 1.5 — Video Poker [CHECK]
+# [x] Milestone 1.5 — Video Poker [CHECK]
 *Week 0*
 
 - [x] Add Video Poker as a game

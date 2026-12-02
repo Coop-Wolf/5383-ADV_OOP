@@ -138,3 +138,14 @@ cd 5383-ADV_OOP/Casino_Game/Casino
 pip install pygame
 python main.py
 ```
+
+### Updating the installer after an application update
+
+1. Delete the `dist` folder that's in /Casino_Game/Casino
+2. Navigate to `Casino_Game/Casino/`
+3. Run 
+   ```bash
+   pyinstaller --onedir --name "CoopsCasino" --add-data "UI;UI" --add-data "Classes;Classes" main.py
+   ```
+4. Run the Casino_Setup_Generator.iss script in Inno installer (Need Inno Installer Application)
+5. Updated installer will be in the Output folder and named `CoopsCasino_Setup.exe`
