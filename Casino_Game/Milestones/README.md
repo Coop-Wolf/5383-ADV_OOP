@@ -1,6 +1,5 @@
 # Casino Project Milestones
 
----
 
 # Milestone 1 — Finish the Casino Engine
 *Week 1*
