@@ -1,11 +1,9 @@
 # Casino Project Milestones
 
-**Tech stack:** Python, Pygame (GUI), SQLite (database)
-
 ---
 
-# [x] Milestone 1 — Finish the Casino Engine
-*Week 0*
+# Milestone 1 — Finish the Casino Engine
+*Week 1*
 
 **Goal:** Make the current terminal casino stable and complete.
 
@@ -28,17 +26,8 @@
 
 ---
 
-# [x] Milestone 1.5 — Video Poker [CHECK]
-*Week 0*
-
-- [x] Add Video Poker as a game
-- [x] Keep multi-player Poker in the codebase for now, but do not use it
-- [x] Test gameplay
-
----
-
 # Milestone 2 — Separate Game Logic from the Terminal [CHECK]
-*Week 0*
+*Week 2*
 
 **Goal:** Make the casino engine independent of `input()` and `print()`.
 
@@ -65,7 +54,7 @@ Game Logic ──┤
 ---
 
 # Milestone 3 — Add the SQLite Database
-*Week 1*
+*Week 2*
 
 **Goal:** Persist player information so it survives when the application stops.
 
@@ -88,19 +77,19 @@ Game Logic ──┤
 ---
 
 # Milestone 4 — Build the Pygame Foundation
-*Week 2-6*
+*Week 2-3*
 
 **Goal:** Create the core structure of the desktop application.
 
 ### Tasks
 
-- [ ] Create the Pygame window and main game loop
-- [ ] Create a screen/state manager (login, lobby, game screens)
-- [ ] Create reusable UI components (buttons, text, input boxes)
-- [ ] Create card-drawing/rendering helpers
-- [ ] Create the login screen
-- [ ] Create the casino lobby
-- [ ] Create the player information display (name, chips)
+- [x] Create the Pygame window and main game loop
+- [x] Create a screen/state manager (login, lobby, game screens)
+- [x] Create reusable UI components (buttons, text, input boxes)
+- [x] Create card-drawing/rendering helpers
+- [x] Create the login screen
+- [x] Create the casino lobby
+- [x] Create the player information display (name, chips)
 
 ### Checkpoint
 
@@ -109,22 +98,22 @@ Game Logic ──┤
 ---
 
 # Milestone 5 — Build the Game Screens
-*Weeks 7–9*
+*Weeks 4-7*
 
 **Goal:** Create the visual interface for each casino game.
 
 ### Tasks
 
-- [ ] Create Blackjack screen
-- [ ] Create Video Poker screen
-- [ ] Create War screen
-- [ ] Create betting controls
-- [ ] Create game action buttons
-- [ ] Display cards and game state
-- [ ] Connect game actions to the casino engine
-- [ ] Update chips and statistics after each round
-- [ ] Handle invalid actions and errors in the UI (e.g., bet exceeds chips)
-- [ ] Add basic styling
+- [x] Create Blackjack screen
+- [x] Create Video Poker screen
+- [x] Create War screen
+- [x] Create betting controls
+- [x] Create game action buttons
+- [x] Display cards and game state
+- [x] Connect game actions to the casino engine
+- [x] Update chips and statistics after each round
+- [x] Handle invalid actions and errors in the UI (e.g., bet exceeds chips)
+- [x] Add basic styling
 
 ### Checkpoint
 
@@ -132,49 +121,60 @@ Game Logic ──┤
 
 ---
 
-# Milestone 6 - Game Chat for multiplayer communication
+# Milestone 6 - Create slot games
+*Weeks 7-8*
+
+**Goal:** Add slot games for users to play
+
+### Tasks
+- [x] Create Fuits game
+- [x] Create WildWest game
+- [x] Create GoldRush game
+- [x] Create CowsGoneWile game
+- [x] Create UI screens for each game
+- [x] Test all games
+
+### Checkpoint
+
+> All slot games run smoothly, backend logic is correct, and bonus games work correctly.
+
+
+---
+
+# Milestone 7 - Game Chat for multiplayer communication
+*Week 8-9*
+
+**Goal:*** Allow users to chat with everyone playing the game.
 
 ### Tasks
 
-- [ ] Create Chat class
-- [ ] Create server and client files that will allow clients to message eachother
-- [ ] Add a message box to the screen
-- [ ] Create functionality to send message, receive message, hide chat, wrap text, scroll
-- [ ] Add messages in slot games what will send a global message like, "Travis won $20000 on Wild Wild West!"
+- [x] Create Chat class
+- [x] Create server and client files that will allow clients to message eachother
+- [x] Add a message box to the screen
+- [x] Create functionality to send message, receive message, hide chat, wrap text, scroll
+- [x] Add messages in slot games what will send a global message like, "Travis won $20000 on Wild Wild West!"
+
+### Checkpoint
+
+> Users are able to chat with oneanother.
 
 
-# Milestone 7 — Integration, Polish, and Testing
+# Milestone 8 — Integration, Polish, and Testing
 *Week 10*
 
 **Goal:** Make the desktop application complete, stable, and demo-ready.
 
 ### Tasks
 
-- [ ] Maximize screen
-- [ ] Create a player statistics screen
-- [ ] Make Blackjack fully playable end to end
-- [ ] Make Video Poker fully playable end to end
-- [ ] Make War fully playable end to end
-- [ ] Handle edge cases (out of chips, invalid login, duplicate accounts)
-- [ ] Fix bugs and refactor duplicated code
-- [ ] Test the complete player lifecycle
-- [ ] Write final documentation
-
-### Architecture
-
-```
-┌───────────────┐
-│  Pygame UI    │
-└──────┬────────┘
-       ↕
-┌───────────────┐
-│Casino Engine  │
-└──────┬────────┘
-       ↕
-┌───────────────┐
-│SQLite Database│
-└───────────────┘
-```
+- [x] Maximize screen
+- [x] Create a player statistics screen
+- [x] Make Blackjack fully playable end to end
+- [x] Make Video Poker fully playable end to end
+- [x] Make War fully playable end to end
+- [x] Handle edge cases (out of chips, invalid login, duplicate accounts)
+- [x] Fix bugs and refactor duplicated code
+- [x] Test the complete player lifecycle
+- [x] Write final documentation
 
 ### Checkpoint
 
@@ -182,15 +182,14 @@ Game Logic ──┤
 
 ---
 
-# Milestone 8 - Packaging and creating installer
+# Milestone 9 - Packaging and creating installer
+*Week 10*
 
 **Goal:** Make the desktop application installable to anyone
 
-- [ ] Create installer
+- [x] Create installer
+- [x] Allow it to be downloadable/installable
 
+### Checkpoint
 
-The following milestones were dropped because the project is now a desktop app instead of a web app:
-
-- FastAPI backend
-- Web UI and connecting the UI to the backend
-- Deployment (hosting, HTTPS, domain, production database)
+> I'm able to download, install, and run the app on another device.

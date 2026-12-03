@@ -85,6 +85,106 @@ Connect multiple players on the same Wi-Fi or mobile hotspot via **TCP port `555
 
 ---
 
+## Project Structure
+
+```
+Casino_Game/
+├── README.md
+├── Casino/                          # Main application
+│   ├── main.py                      # Entry point
+│   ├── client.py                    # Chat client
+│   ├── casino.db                    # SQLite database
+│   ├── casino_backup_1.db           # Database backup
+│   ├── CoopsCasino.spec             # PyInstaller build config
+│   ├── Casino_Setup_Generator.iss   # Installer script
+│   ├── build/ , dist/ , Output/     # Generated build output
+│   │
+│   ├── Classes/                     # Backend game logic
+│   │   ├── game.py                  # Shared Game base class
+│   │   ├── player.py                # Shared Player base class
+│   │   ├── dealer.py                # Shared Dealer base class
+│   │   ├── card.py                  # Shared Card base class
+│   │   ├── deck.py                  # Shared Deck base class
+│   │   ├── hand.py                  # Shared Hand base class
+│   │   ├── util.py                  # Helpers (e.g. username validation)
+│   │   ├── Blackjack/               # Blackjack specific classes
+│   │   │   ├── blackjack.py
+│   │   │   ├── blackjackdealer.py
+│   │   │   ├── blackjackhand.py
+│   │   │   └── blackjackplayer.py
+│   │   ├── VideoPoker/             # Video Poker specific classes
+│   │   │   ├── videopoker.py
+│   │   │   ├── videopokerhand.py
+│   │   │   └── videopokerplayer.py
+│   │   ├── War/
+│   │   │   ├── war.py
+│   │   │   └── warplayer.py
+│   │   └── Slots/
+│   │       ├── slot.py              # Slot base class
+│   │       ├── fruits.py
+│   │       ├── wildwest.py
+│   │       ├── goldrush.py
+│   │       └── cowsgonewild.py
+│   │
+│   ├── Database/
+│   │   ├── createDB.py              # Creates tables in casino.db
+│   │   ├── database.py              # Database class
+│   │   ├── Insert_Slots.py          # Inserts Slots rows/stats
+│   │   ├── db_test.py               # Database tests
+│   │   └── db_info.md               # Schema documentation
+│   │
+│   └── UI/                          # Pygame interface
+│       ├── constants.py             # Window size, fonts, game list
+│       ├── cards.py                 # Card drawing
+│       ├── chips.py                 # Clickable chip bet panel
+│       ├── symbols.py               # Slot symbols
+│       ├── slots_helper.py          # Shared slot screen helpers
+│       ├── widgets.py               # Reusable UI components
+│       ├── chat_overlay.py          # In-game chat overlay
+│       └── screens/                 # Folder of all rendered screens
+│           ├── screenUI.py
+│           ├── loginUI.py           # Login screen
+│           ├── menuUI.py            # Main menu screen
+│           ├── statsUI.py
+│           ├── settingsUI.py        # Settings screen
+│           ├── add_fundsUI.py
+│           ├── blackjackUI.py
+│           ├── videoPokerUI.py
+│           ├── warUI.py             # War game screen
+│           ├── slotsmenuUI.py
+│           ├── fruitsUI.py
+│           ├── wildwestUI.py
+│           ├── goldrushUI.py
+│           └── cowsgonewildUI.py    # Slots game screen
+│
+├── Server/
+│   └── server.py
+├── Diagrams/
+│   ├── Casino_UML.png
+│   ├── BlackJack_UML.png
+│   └── BJ_SequenceDiagram.png
+├── Milestones/
+│   └── README.md
+└── Weekly_Reports/
+    ├── Week 1.txt
+    ├── Week 2.txt
+    └── Week 3.txt
+```
+
+### Folder Overview
+
+| Folder | Purpose |
+|--------|---------|
+| `Casino/Classes/` | Game rules and backend logic |
+| `Casino/Database/` | SQLite schema and tests |
+| `Casino/UI/` | Pygame screens and reusable components |
+| `Server/` | Multiplayer chat server |
+| `Diagrams/` | UML and sequence diagrams |
+| `Milestones/` | Development milestone table |
+| `Weekly_Reports/` | Weekly progress reports |
+
+---
+
 ## 🚀 Installation & How to Run
 
 ### 🪟 Windows (Recommended)
