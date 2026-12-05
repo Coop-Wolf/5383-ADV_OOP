@@ -1,4 +1,101 @@
 // ====================
+// 60fps Money Roll-Up State
+// ====================
+
+let serverMoney = 0;
+let incomePerSecond = 0;
+let lastSyncTime = performance.now();
+let hasSynced = false;
+
+
+function animateMoney(now) {
+
+    const moneyElement = document.getElementById("money");
+
+    if (moneyElement && hasSynced) {
+        const elapsedSeconds = Math.min((now - lastSyncTime) / 1000, 1.5);
+        const projectedMoney = serverMoney + incomePerSecond * Math.max(0, elapsedSeconds);
+        moneyElement.textContent = formatMoney(projectedMoney);
+    }
+
+    requestAnimationFrame(animateMoney);
+}
+
+
+// ====================
+// Achievement Toasts
+// ====================
+
+let knownUnlockedAchievements = null;
+
+
+function checkAchievementToasts(achievements) {
+
+    if (!Array.isArray(achievements)) {
+        return;
+    }
+
+    if (knownUnlockedAchievements === null) {
+        knownUnlockedAchievements = new Set(
+            achievements
+                .filter(a => a.unlocked)
+                .map(a => a.id)
+        );
+        return;
+    }
+
+    achievements.forEach(achievement => {
+        if (achievement.unlocked && !knownUnlockedAchievements.has(achievement.id)) {
+            knownUnlockedAchievements.add(achievement.id);
+            showAchievementToast(achievement);
+        }
+    });
+}
+
+
+function showAchievementToast(achievement) {
+
+    let container = document.getElementById("toast-container");
+
+    if (!container) {
+        container = document.createElement("div");
+        container.id = "toast-container";
+        container.className = "toast-container";
+        document.body.appendChild(container);
+    }
+
+    const toast = document.createElement("div");
+    toast.className = "achievement-toast";
+    toast.innerHTML = `
+        <div class="toast-icon">🏆</div>
+        <div class="toast-body">
+            <div class="toast-title">Achievement Unlocked!</div>
+            <div class="toast-name">${achievement.name}</div>
+            <div class="toast-desc">${achievement.description}</div>
+        </div>
+    `;
+
+    toast.addEventListener("click", () => {
+        toast.classList.add("hiding");
+        setTimeout(() => toast.remove(), 250);
+    });
+
+    container.appendChild(toast);
+
+    requestAnimationFrame(() => {
+        toast.classList.add("visible");
+    });
+
+    setTimeout(() => {
+        if (toast.isConnected) {
+            toast.classList.add("hiding");
+            setTimeout(() => toast.remove(), 250);
+        }
+    }, 4000);
+}
+
+
+// ====================
 // Update Game
 // ====================
 
@@ -6,6 +103,13 @@ async function updateGame() {
 
     const response = await fetch("/game");
     const game = await response.json();
+
+    serverMoney = game.money;
+    incomePerSecond = game.income_per_second;
+    lastSyncTime = performance.now();
+    hasSynced = true;
+
+    checkAchievementToasts(game.achievements);
 
 
     // ====================
@@ -670,8 +774,43 @@ async function prestige() {
 
 
 // ====================
+// Single-Page Tabs
+// ====================
+
+function switchTab(tabName) {
+
+    const validTabs = ["farm", "shop", "achievements"];
+    const target = validTabs.includes(tabName) ? tabName : "farm";
+
+    document.querySelectorAll(".tab-panel").forEach(panel => {
+        panel.classList.toggle("active", panel.id === `tab-${target}`);
+    });
+
+    document.querySelectorAll(".bottom-nav .nav-item").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === target);
+    });
+
+    if (window.location.hash !== `#${target}`) {
+        history.replaceState(null, "", `#${target}`);
+    }
+}
+
+
+function initTabs() {
+
+    const hashTab = window.location.hash.replace("#", "");
+    const initialTab = hashTab || document.body.dataset.initialTab || "farm";
+    switchTab(initialTab);
+}
+
+
+// ====================
 // Start Game
 // ====================
+
+initTabs();
+
+requestAnimationFrame(animateMoney);
 
 updateGame();
 

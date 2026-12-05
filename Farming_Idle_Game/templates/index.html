@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 
-<body>
+<body data-initial-tab="{{ initial_tab | default('farm') }}">
 
     <main class="game">
 
@@ -46,7 +46,10 @@
             </div>
 
 
-            <!-- Prestige -->
+            <!-- Tab: Farm -->
+        <div id="tab-farm" class="tab-panel active">
+
+        <!-- Prestige -->
             <div class="stat-card prestige-card">
 
                 <span class="stat-label">Prestige</span>
@@ -61,6 +64,9 @@
 
         </section>
 
+
+        <!-- Tab: Farm -->
+        <div id="tab-farm" class="tab-panel active">
 
         <!-- Prestige -->
         <section class="section">
@@ -196,28 +202,94 @@
 
         </section>
 
+        </div>
+
+
+        <!-- Tab: Shop -->
+        <div id="tab-shop" class="tab-panel">
+            <section class="section">
+                <div class="section-header">
+                    <div>
+                        <h2>🛒 Farm Shop</h2>
+                        <p>Purchase new equipment to grow your farm.</p>
+                    </div>
+                </div>
+
+                <!-- Farmers -->
+                <div class="shop-section">
+                    <h3>👨‍🌾 Farmers</h3>
+                    <div id="farmer-shop" class="shop-grid"></div>
+                </div>
+
+                <!-- Plows -->
+                <div class="shop-section">
+                    <h3>🚜 Plows</h3>
+                    <div id="plow-shop" class="shop-grid"></div>
+                </div>
+
+                <!-- Tractors -->
+                <div class="shop-section">
+                    <h3>🚜 Tractors</h3>
+                    <div id="tractor-shop" class="shop-grid"></div>
+                </div>
+
+                <!-- Harvesters -->
+                <div class="shop-section">
+                    <h3>🌾 Harvesters</h3>
+                    <div id="harvester-shop" class="shop-grid"></div>
+                </div>
+
+                <!-- Crop Dusters -->
+                <div class="shop-section">
+                    <h3>✈️ Crop Dusters</h3>
+                    <div id="crop-duster-shop" class="shop-grid"></div>
+                </div>
+
+                <!-- Drones -->
+                <div class="shop-section">
+                    <h3>🚁 Drones</h3>
+                    <div id="drone-shop" class="shop-grid"></div>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- Tab: Achievements -->
+        <div id="tab-achievements" class="tab-panel">
+            <section class="section">
+                <div class="section-header">
+                    <div>
+                        <h2>🏆 Achievements</h2>
+                        <p>
+                            <span id="achievement-count">0 / 9 unlocked</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div id="achievements" class="achievement-grid"></div>
+            </section>
+        </div>
+
     </main>
 
 
     <!-- Navigation -->
     <nav class="bottom-nav">
 
-        <a href="/" class="nav-item active">
+        <button type="button" class="nav-item active" data-tab="farm" onclick="switchTab('farm')">
             <span class="nav-icon">🌾</span>
             <span>Farm</span>
-        </a>
+        </button>
 
-
-        <a href="/shop" class="nav-item">
+        <button type="button" class="nav-item" data-tab="shop" onclick="switchTab('shop')">
             <span class="nav-icon">🛒</span>
             <span>Shop</span>
-        </a>
+        </button>
 
-
-        <a href="/achievements" class="nav-item">
+        <button type="button" class="nav-item" data-tab="achievements" onclick="switchTab('achievements')">
             <span class="nav-icon">🏆</span>
             <span>Achievements</span>
-        </a>
+        </button>
 
     </nav>
 

@@ -483,6 +483,13 @@ body {
     margin-bottom: 3px;
 }
 
+button.nav-item {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
 .nav-item:hover {
     color: #4caf50;
 }
@@ -602,5 +609,86 @@ color: #888;
     font-size: 13px;
     font-weight: bold;
 
+    color: #666;
+}
+
+/* ====================
+   Achievement Toasts
+   ==================== */
+
+.toast-container {
+    position: fixed;
+    right: 20px;
+    bottom: 90px;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    max-width: 320px;
+}
+
+/* ====================
+   Single-Page Tabs
+   ==================== */
+
+.tab-panel {
+    display: none;
+}
+
+.tab-panel.active {
+    display: block;
+}
+
+.achievement-toast {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: white;
+    border-left: 5px solid #4caf50;
+    border-radius: 10px;
+    padding: 12px 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+
+    cursor: pointer;
+    opacity: 0;
+    transform: translateX(24px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.achievement-toast.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.achievement-toast.hiding {
+    opacity: 0;
+    transform: translateX(24px);
+}
+
+.toast-icon {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.toast-title {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #4caf50;
+    letter-spacing: 0.5px;
+}
+
+.toast-name {
+    font-size: 15px;
+    font-weight: bold;
+    color: #222;
+    margin: 2px 0;
+}
+
+.toast-desc {
+    font-size: 13px;
     color: #666;
 }
